@@ -22,7 +22,4 @@ O objetivo é apresentar a marca **Pequi Tech**, com uma navegação simples e e
 
 ---
 
-## 📱 Demonstração
-<img src="assets/p0 1.png" alt="Preview do site" width="400">
 
----
